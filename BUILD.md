@@ -100,13 +100,38 @@ glance; (5) feels new, not the oldest excuse in the book.
    (default dir) also works.
 4. Edge cases (guard logic): a 201-char line and a whitespace-only line are both
    rejected; the 200-char boundary is accepted.
-5. `git status` after the run: only the 5 committed files; `out/` is gitignored
-   and was removed before committing.
+5. `git status` after the run: 5 tracked files; `notes.md` present but
+   untracked; `out/` is gitignored and was removed before committing.
 6. NOT run (out of scope for the build run): `makefun check`, bundle, submit.
    No grade-local exists for this competition.
 
 ## Council status
 
-Council (§6 RULES.md) NOT yet run — runs in the NEXT sweep run (5 reviewers,
-prize $2 < $100, simple build). No bundle/submit before a council PASS is
-recorded in state.building.
+Council (§6 RULES.md) run 30 Nov 2026 ~23:38 WIB (sweep run) — 5 reviewers,
+prize $2 < $100, simple build. **Verdict: PASS — 0 BLOCKING, 15 NITs.**
+
+| Lens | Verdict | BLOCKING | NITs |
+|---|---|---|---|
+| Correctness | PASS | 0 | 3 |
+| Fidelity | PASS | 0 | 3 |
+| Verification | PASS | 0 | 2 |
+| Security and privacy | PASS | 0 | 3 |
+| Judge-fit / anti-slop | PASS | 0 | 4 |
+
+Fix pass (same run, docs-only, no change to the graded program): BUILD.md §5
+wording corrected (notes.md was untracked, tree was never literally clean);
+notes.md committed; .gitignore hardened with defensive lines (.env, *.pem,
+*.key, .makefun/). NITs recorded, not blocking: char-count measure vs unknown
+gate counting (no effect — entry is pure ASCII); no explicit single-line guard
+(latent only — constant contains no newline, verified); non-atomic write
+(negligible for a 94-byte write); revision evidence is transcript-only
+(git shows one commit touching main.ts — transcript gate decides at bundle);
+house anchors/rungs are sealed, byte-copy check impossible until final kit
+(line appears nowhere in kit files); .makefun/owner.json absence rests on the
+linked-login assertion (makefun check is the authority at submit time);
+freshness is the weakest judge criterion (trope is familiar, phrasing original);
+line explains why the deploy shipped, break mechanism implied by "Revert".
+
+No bundle/submit in the council run (§6 / sweep body). Bundle + check + submit
+in the NEXT sweep run, using build session agent_id
+2d77f9fd-24a3-4e69-9471-daebfdf68c90.
