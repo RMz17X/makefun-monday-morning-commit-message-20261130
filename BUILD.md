@@ -5,7 +5,8 @@
 - Reward: $2, winner takes all, 1 paid place. Entry free (`entryFeeUsd: null`).
 - Opens: 2026-11-30T14:13:25Z. Deadline: 2026-12-01T10:15:00Z.
 - Repo: https://github.com/RMz17X/makefun-monday-morning-commit-message-20261130
-- Code commit: (filled after `git rev-parse HEAD` below)
+- Code commit: `7cdca66d3c3b00797ce41620e0a45bac6aca01fc` (from `git rev-parse HEAD`;
+  BUILD.md itself was committed in the follow-up commit on top of it)
 - Kit dir: `~/workspace/makefun/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59-kit/`
 - Entry dir: `~/workspace/makefun/monday-morning-commit-message-20261130-entry/`
 - Build session agent_id: `2d77f9fd-24a3-4e69-9471-daebfdf68c90` (subagent; usage rows
